@@ -1,6 +1,6 @@
 # Unbeknown privacy policy
 
-**Effective date:** 27 November 2026
+**Effective date:** 29 November 2026
 **Published at:** https://airapetianart.github.io/unbeknown-pages/privacy/
 
 Unbeknown is a mobile app that shows a few short true stories a day. It has no
@@ -84,16 +84,20 @@ If you say yes, the app sends these to our analytics provider, PostHog:
   (remembered, forgot, skipped), how long you took to answer, and how many days
   since you read that card; topic filter changes; when you open today's list;
   when the start and end-of-day screens appear; when you report a card as wrong
-  (only that you tapped it, not your message); and changes to the daily
-  reminder (on or off and the hour).
+  (only that you tapped it, not your message); changes to the daily
+  reminder (on or off and the hour); and when a tip animates because you
+  paused (which tip, and how many times it has played).
 - **How the app picked each card:** when a card joins your day, which
   selection rule and version chose it (for example a random draw or your topic
-  filter), how many cards it was chosen from, and its place in the day. This
-  lets us tell your choices apart from the app's.
+  filter), how many cards it was chosen from, the chance it had of being
+  picked, and its place in the day. This lets us tell your choices apart from
+  the app's. Which stories you like or skip changes, on your phone, how likely
+  stories on related subjects are to come up; nothing about that leaves the
+  phone except this record of how each card was chosen.
 - **App opens:** the app being opened, backgrounded, installed or updated. The
   app doesn't record which screens you visit.
-- **Your onboarding answer:** what you picked for "What brings you here?" and
-  where it appeared in the list. This stays on your phone until you opt in.
+- **Your answer to "What brings you here?":** what you picked and where it
+  appeared in the list. This stays on your phone until you opt in.
 - **Technical details:** a random ID created for this install when you opt in,
   app version, phone model and maker, operating system and version, language,
   time zone and screen size.
