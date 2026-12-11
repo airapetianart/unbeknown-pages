@@ -62,8 +62,8 @@ Deleting the app deletes all of this. (See "Your choices".)
 
 ### 1. Usage analytics (only if you opt in)
 
-The last onboarding screen, before your first card, asks once, "Help improve
-Unbeknown?", with "No thanks" and "Share" side by side. You can change your
+The last onboarding screen, before your first card, asks once, "Shape the
+next stories?", with "No thanks" and "Share" side by side. You can change your
 answer at any time in **Settings › Privacy › Share usage
 data**. Until you say yes, the app doesn't start the analytics library at all:
 nothing is sent to PostHog and no analytics ID is stored on your phone.
@@ -139,7 +139,7 @@ legitimate interest in delivering a working, accurate app (GDPR Art. 6(1)(f)).
 
 ### 3. When you email us
 
-"Something wrong with this?" on a card opens your own email app with the card's
+"Spot a mistake?" on a card opens your own email app with the card's
 ID filled in. Nothing is sent unless you send the email. If you do, we receive
 your email address and whatever you write, and use them only to check the card
 and reply. Legal basis: our legitimate interest in correcting content and

@@ -14,7 +14,7 @@ store listing or Settings).
 
 ## Report a wrong card
 
-Every card has **"Something wrong with this?"** at the end of the story. Tap it
+Every card has a **"Spot a mistake?"** button at the end of the story. Tap it
 and your email app opens with the card's ID filled in; add what's wrong and,
 if you can, a source. If no email app is set up, the app copies the card ID so
 you can send it to unbeknown.app@gmail.com yourself.
