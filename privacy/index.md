@@ -1,6 +1,6 @@
 # Unbeknown privacy policy
 
-**Effective date:** 29 November 2026
+**Effective date:** 16 December 2026 (previous version: 29 November 2026)
 **Published at:** https://airapetianart.github.io/unbeknown-pages/privacy/
 
 Unbeknown is a mobile app that shows a few short true stories a day. It has no
@@ -79,14 +79,22 @@ If you say yes, the app sends these to our analytics provider, PostHog:
   day), opened or skipped (and how long it was on screen first), read (for how
   long, how far you scrolled, whether you reached the end, and the story's
   length), liked or un-liked, saved or unsaved, shared (and which kind of share
-  target the phone reports, such as "Messages"), or reopened from Saved; where
-  you did it (the cards, Saved, or today's list); your memory-check answer
-  (remembered, forgot, skipped), how long you took to answer, and how many days
-  since you read that card; topic filter changes; when you open today's list;
-  when the start and end-of-day screens appear; when you report a card as wrong
-  (only that you tapped it, not your message); changes to the daily
-  reminder (on or off and the hour); and when a tip animates because you
-  paused (which tip, and how many times it has played).
+  target the phone reports, such as "Messages"), or reopened from the Library
+  (and which list: read, liked or saved); where you did it (the cards, the
+  Library, or today's list); your memory-check answer (remembered, forgot,
+  skipped), how long you took to answer, and how many days since you read that
+  card; your answer to "Heard this one?" before a story that corrects a common
+  belief (believed it, doubted it, or hadn't heard it); when you open a word's
+  explanation or its "Read more" link (which word), or a card's sources (how
+  many there are, and whether you opened the main one or another); when you
+  open the Library's progress view or a topic in it; topic filter changes; when
+  you open today's list; when the start and end-of-day screens appear (which
+  cards the end-of-day screen lists, and how many days since your last visit);
+  when you report a card as wrong (only that you tapped it, not your message);
+  changes to the daily reminder (on or off and the hour); opening the app from
+  a reminder (which one of the week, whether it showed a story's opening line,
+  and which story); and when a tip animates because you paused (which tip, and
+  how many times it has played).
 - **How the app picked each card:** when a card joins your day, which
   selection rule and version chose it (for example a random draw or your topic
   filter), how many cards it was chosen from, the chance it had of being
@@ -151,13 +159,22 @@ then delete them. Our email is provided by Google (Gmail).
 If you turn on the daily reminder, the app asks your phone's permission to show
 notifications and schedules them on the phone itself, a week ahead; the next
 one shows the opening line of your next story. Reminders are local
-notifications: no push token is created and nothing is sent to us.
+notifications: no push token is created and the reminders themselves send
+nothing to us. If you share usage data, the app records that it was opened
+from a reminder (see above).
 
 ### 5. Sharing a card
 
 Sharing uses your phone's share sheet. What you share, and with whom, is between
 you and the app you pick; we only learn that a card was shared if you've opted
 in to analytics.
+
+### 6. Source and "Read more" links
+
+Sources, and "Read more" under a word's explanation, open that website in a
+browser inside the app. The website receives your visit as with any web page,
+under its own privacy policy; we don't see what you do there (only, if you
+share usage data, that you opened the link).
 
 ## What we don't do
 

@@ -4,7 +4,7 @@
 
 Unbeknown gives you a few short true stories a day, from history, science,
 language and more, plus one memory check on something you read before. Then
-you're done for the day. No account, no feed to scroll forever.
+see you tomorrow. No account, no feed to scroll forever.
 
 ## Get help
 
@@ -25,8 +25,8 @@ to install anything.
 ## Daily reminder
 
 Turn it on or off, and pick the time, in **Settings**. It's a notification
-scheduled on your phone, showing the opening line of your next story; nothing
-is sent to us. If it doesn't appear, check
+scheduled on your phone, showing the opening line of your next story; the
+reminder itself sends nothing to us. If it doesn't appear, check
 that notifications for Unbeknown are allowed in your phone's settings.
 
 ## Turn analytics off (or on)
@@ -43,7 +43,9 @@ sharing is on or off. It's never sent; turning sharing on doesn't upload it.
 If the app asks "What's shared has changed", we've changed what sharing
 includes. Sharing is paused until you answer again.
 
-The same screen has links to this page and the privacy policy.
+**Settings › Privacy › How your data is used** lists what stays on your phone
+and what's shared. Links to this page and the privacy policy are under
+**Settings › About**.
 
 ## Delete your data
 
